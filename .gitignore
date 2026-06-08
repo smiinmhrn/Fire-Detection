@@ -1,0 +1,11 @@
+
+fire_dataset/
+*.zip
+*.tar.gz
+
+*.pth
+*.pt
+
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
